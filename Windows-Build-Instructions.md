@@ -9,7 +9,7 @@ This page provides information on how to build superglu library for the Windows 
 To build and install superglu using the Visual Studio Environment, do the following:
 
 `````
-(1) git clone --recurse-submodules https://github.com/coin3d/superglu superglu
+(1) git clone --recurse-submodules https://github.com/magic-lantern-studio/superglu.git superglu
 (2) cmake -Hsuperglu -Bsuperglu_build -G "Visual Studio 17 2022" -A x64 -DCMAKE_INSTALL_PREFIX=C:\Coin3D
 (3) cmake --build superglu_build --target ALL_BUILD --config Release -- /nologo /verbosity:minimal /maxcpucount
 (4) cmake --build superglu_build --target INSTALL --config Release -- /nologo /verbosity:minimal /maxcpucount
