@@ -13,7 +13,7 @@ TBD
 To build and install superglu using the MSYS2 Environment, do the following:
 
 `````
-(1) git clone --recurse-submodules https://github.com/coin3d/superglu superglu
+(1) git clone --recurse-submodules https://github.com/magic-lantern-studio/superglu.git superglu
 (2) cmake -Hsuperglu -Bsuperglu_build -G "MSYS Makefiles" -DCMAKE_INSTALL_PREFIX=/c/Coin3D
 (3) cd superglu_build
 (4) make install
